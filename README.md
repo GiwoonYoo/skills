@@ -1,20 +1,21 @@
 # skills
 
-외부 GitHub 저장소의 스킬을 복사하지 않고 원본 저장소를 직접 가리키는 Claude 플러그인 마켓플레이스입니다.
-업데이트하면 각 원작자 저장소의 최신 버전을 받아옵니다.
+A Multi-purpose skill repository link backup for ChatGPT and Claude.
+Use this to track each skill's origin link and its most up-to-date version.
 
-| 플러그인 | 원본 | 스킬 |
+| Plugin | Origin | Link |
 | --- | --- | --- |
-| interfaces | jakubkrehel/skills | better-* 7종, interface-review, explain-interface, break, build-design, teardown, state-machine, variant, afk |
-| cyclomatic-complexity | saurabhkumar8112/cyclomatic-complexity-skill | cyclomatic-complexity |
-| eli5 | dreambigou/eli5 | eli5 |
-| archify | tt-a1i/archify | archify |
-| lieflat-charts | larashero3-dotcom/lieflat-charts | lieflat-charts |
-| amicro | Subhan-code/Amicro--Micro-transitions- | amicro-design-system |
-| sepia | Nanako0129/sepia | sepia, sepia-write, sepia-review, sepia-refactor, sepia-recreate, sepia-hemingway |
-| yomiyasu | nanaism/yomiyasu | yomiyasu |
-| mattpocock-skills | mattpocock/skills | tdd, diagnosing-bugs, code-review, grilling 등 (저장소 설정 그대로) |
-| cursor-team-kit-picks | cursor/plugins (cursor-team-kit) | thermo-nuclear-code-quality-review, weekly-review, what-did-i-get-done, check-compiler-errors, verify-this, run-smoke-tests, make-pr-easy-to-review, get-pr-comments |
+| interfaces | jakubkrehel/skills | https://github.com/jakubkrehel/skills|
+| cyclomatic-complexity | saurabhkumar8112/cyclomatic-complexity-skill | https://github.com/saurabhkumar8112/cyclomatic-complexity-skill |
+| eli5 | dreambigou/eli5 | https://github.com/dreambigou/eli5 |
+| archify | tt-a1i/archify | https://github.com/tt-a1i/archify |
+| lieflat-charts | larashero3-dotcom/lieflat-charts | https://github.com/larashero3-dotcom/lieflat-charts |
+| amicro | Subhan-code/Amicro--Micro-transitions- | https://github.com/Subhan-code/Amicro--Micro-transitions- |
+| sepia | Nanako0129/sepia | https://github.com/Nanako0129/sepia |
+| yomiyasu | nanaism/yomiyasu | https://github.com/nanaism/yomiyasu |
+| mattpocock-skills | mattpocock/skills | https://github.com/mattpocock/skills |
+| cursor-team-kit-picks | cursor/plugins (cursor-team-kit) | https://github.com/cursor/plugins |
+| ffmpeg-skill | kajisho5/ffmpeg-skill | https://github.com/kajisho5/ffmpeg-skill |
 
 ## 스킬 추가하기
 
